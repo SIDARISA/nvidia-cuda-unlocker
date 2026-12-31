@@ -81,7 +81,7 @@ Use the companion diagnostic executable to check the current GPU state:
 ```bash
 ssdiag --inventory
 ssdiag --check-unlock
-The tool reports whether the CUDA cores and Tensor paths are active.
+```bash
 
 ❓ FAQ
 Is this permanent?
