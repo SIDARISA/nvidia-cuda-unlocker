@@ -103,6 +103,4 @@ This is expected. The GPU briefly resets during the register reconfiguration. Wa
 This is an experimental community research project. It is not affiliated with NVIDIA Corporation. Use at your own risk. The authors are not responsible for hardware damage, data loss, or system instability.
 
 🔎 Search Tags (Indexing)
-nv-uefi-unlocker
-nv uefi unlocker
-NVIDIA CUDA unlocker, GPU core unlock, RTX 20 30 40 unlock, GTX 16 unlock, UEFI GPU utility, Tensor core unlock, CUDA core recovery, NVIDIA performance unlock, pre-driver unlocker.
+nv-uefi-unlocker, nv uefi unlocker, NVIDIA CUDA unlocker, GPU core unlock, RTX 20 30 40 unlock, GTX 16 unlock, UEFI GPU utility, Tensor core unlock, CUDA core recovery, NVIDIA performance unlock.
