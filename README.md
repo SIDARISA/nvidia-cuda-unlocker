@@ -83,6 +83,7 @@ ssdiag --inventory
 ssdiag --check-unlock
 ```
 The tool reports whether the CUDA cores and Tensor paths are active.
+
 ❓ FAQ
 Is this permanent?
 No. All changes are volatile. A full power cycle restores the factory configuration.
